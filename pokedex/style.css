@@ -1,0 +1,71 @@
+.carta {
+
+    width: 300px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    padding: 10px;
+
+}
+
+.nome_numero{
+
+    display: flex;
+    gap: 150px;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.classeTipos {
+
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.classeTipos span{
+
+    background-color: yellow;
+    color: white;
+    padding: 4px 8px;
+    text-align: center;
+    border-radius: 5px;
+
+}
+
+.altura_peso {
+
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+
+}
+
+.atributos .atributo {
+
+    display: flex;
+    gap: 60px;
+    align-items: center;
+
+}
+
+.carta:hover{
+     transform: translateY(-4px)
+}
+
+.imagem img {
+
+    max-width: 100%;
+    min-width: 100%;
+
+}
+
+.badge {
+  background-color: yellow;
+  color: white;
+  padding: 4px 8px;
+  text-align: center;
+  border-radius: 5px;
+}
