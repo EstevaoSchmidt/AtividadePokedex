@@ -1,18 +1,42 @@
+body {
+
+    background-image: url(fundoPokemon.jpg);
+    background-size: cover;
+}
+
+#resultado {
+
+    display: flex;
+    justify-content: center;
+
+}
 .carta {
 
     width: 300px;
     border-radius: 20px;
+    border: solid rgb(255, 208, 0) 6px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-    padding: 10px;
+    padding: 20px 20px;
+    background: linear-gradient(to top, rgb(241, 241, 119), rgb(255, 255, 255));
 
 }
 
 .nome_numero{
 
     display: flex;
-    gap: 150px;
-    justify-content: center;
     align-items: center;
+    justify-content: space-between;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-size: 23px;
+    color: rgb(36, 36, 36);
+
+}
+
+.nome_numero #id {
+
+    font-size: 14px;
+    color: rgb(150, 150, 5);
 
 }
 
@@ -20,18 +44,21 @@
 
     margin-top: 10px;
     display: flex;
-    align-items: center;
+    align-items: end;
     gap: 20px;
 
 }
 
 .classeTipos span{
 
-    background-color: yellow;
+    background-color: rgb(255, 208, 0);
+    border-radius: 30px;
     color: white;
-    padding: 4px 8px;
+    padding: 5px 14px;
     text-align: center;
-    border-radius: 5px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
 
 }
 
@@ -43,16 +70,87 @@
 
 }
 
+.altura_peso .altura{
+
+    font-family: "Roboto", sans-serif;
+    color: rgb(55, 55, 55);
+
+}
+
+.altura_peso .peso{
+
+    font-family: "Roboto", sans-serif;
+    color: rgb(55, 55, 55);
+
+}
+
+#altura {
+
+    font-weight: 800;
+    font-size: 17px;
+    color: rgb(36, 36, 36);
+
+}
+
+#peso {
+
+    font-weight: 800;
+    font-size: 17px;
+    color: rgb(36, 36, 36);
+
+}
+
 .atributos .atributo {
 
     display: flex;
     gap: 60px;
     align-items: center;
+    font-family: "Roboto", sans-serif;
+    color: rgb(55, 55, 55);
+    font-size: 14px;
+    margin-top: 10px;
 
+}
+
+#hp {
+
+    font-weight: 800;
+    color: rgb(36, 36, 36)
+
+}
+
+#ataque {
+
+    font-weight: 800;
+    color: rgb(36, 36, 36)
+    
+}
+
+#defesa {
+
+    font-weight: 800;
+    color: rgb(36, 36, 36)
+
+}
+
+#velocidade {
+
+    font-weight: 800;
+    color: rgb(36, 36, 36)
+    
 }
 
 .carta:hover{
      transform: translateY(-4px)
+}
+
+.imagem {
+
+    background: radial-gradient(circle, rgb(255, 255, 255) , rgb(249, 230, 87));
+    border: solid rgb(255, 208, 0) 2px;
+    border-radius: 20px;
+    margin-top: 15px;
+
 }
 
 .imagem img {
@@ -62,10 +160,8 @@
 
 }
 
-.badge {
-  background-color: yellow;
-  color: white;
-  padding: 4px 8px;
-  text-align: center;
-  border-radius: 5px;
-}
+.linha-pontilhada {
+    border: none;
+    border-top: 2px dotted rgb(255, 208, 0);
+    margin: 10px 0;
+  }

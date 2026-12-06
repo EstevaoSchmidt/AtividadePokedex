@@ -55,7 +55,7 @@ async function mostrarCarta(event, pokemon){
 
     nome.innerText = dadosPokemon.name.charAt(0).toUpperCase() + dadosPokemon.name.slice(1);
 
-    id.innerText = dadosPokemon.id;
+    id.innerText = "#" + dadosPokemon.id;
     
     img.src = `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${dadosPokemon.id}.png`;
 
@@ -65,15 +65,15 @@ async function mostrarCarta(event, pokemon){
 
         const span = document.createElement("span");
 
-        span.textContent = tipoPokemon.type.name;
+        span.textContent = tipoPokemon.type.name.charAt(0).toUpperCase() + tipoPokemon.type.name.slice(1);
 
         tipo.appendChild(span);
 
     });
 
-    altura.innerText = (dadosPokemon.height / 10);
+    altura.innerText = (dadosPokemon.height / 10).toString().replace(".", ",") + " m";
 
-    peso.innerText = (dadosPokemon.weight / 10);
+    peso.innerText = (dadosPokemon.weight / 10).toString().replace(".", ",") + " kg";
 
     hp.innerText = dadosPokemon.stats[0].base_stat;
 
